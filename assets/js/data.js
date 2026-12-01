@@ -96,7 +96,7 @@ const SKILLS = [
     items: [
       { name: "PHP (server-side)",    mark: "php", color: "#777BB4" },
       { name: "Python (server-side)", mark: "Py",  color: "#3776AB" },
-      { name: "Laravel", mark: "Laravel", color: "#FF2D20" }
+      { name: "Laravel", mark: "Lara", color: "#FF2D20" }
     ]
   }
 ];
